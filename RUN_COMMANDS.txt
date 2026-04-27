@@ -1,0 +1,60 @@
+===========================================
+VSCode Me App Run Karne Ke Commands
+===========================================
+
+STEP 1: Dependencies Install Karo
+----------------------------------
+Terminal 1 (Root folder me):
+> npm install
+
+Terminal 2 (Ya same terminal me):
+> cd client
+> npm install
+> cd ..
+
+
+STEP 2: MongoDB Start Karo
+----------------------------
+Windows me MongoDB service check karo ya:
+> mongod
+
+
+STEP 3: Backend Run Karo
+-------------------------
+Terminal 1 (Root folder me):
+> npm run dev
+
+Ya:
+> node server.js
+
+Success: "🚀 Server running on port 5000"
+
+
+STEP 4: Frontend Run Karo
+---------------------------
+Terminal 2 (Naya terminal):
+> cd client
+> npm start
+
+Success: "Compiled successfully! Local: http://localhost:3000"
+
+
+STEP 5: Browser Me Open Karo
+------------------------------
+Frontend: http://localhost:3000
+Backend:  http://localhost:5000
+
+
+===========================================
+Quick Reference
+===========================================
+
+Backend Start:  npm run dev
+Frontend Start: cd client && npm start
+
+Dono Ek Saath:  npm run dev-all (agar concurrently installed hai)
+
+Stop Karne Ke Liye: Ctrl + C (terminal me)
+
+
+===========================================
